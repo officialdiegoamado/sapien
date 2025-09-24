@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisdom - Sapien</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Language Toggle -->
+        <div class="language-toggle">
+            <button id="langToggle" class="lang-btn">
+                <span class="flag">🇪🇸</span>
+                <span class="lang-text">Español</span>
+            </button>
+        </div>
+
+        <!-- Back Button -->
+        <div class="back-navigation">
+            <a href="index.html" class="back-btn">
+                <span>←</span>
+                <span data-en="Back to Home" data-es="Volver al Inicio">Back to Home</span>
+            </a>
+        </div>
+
+        <!-- Content Sections -->
+        <main class="content-container">
+            <!-- Wisdom Display -->
+            <div class="wisdom-display" id="wisdomDisplay">
+                <div class="unified-wisdom-card">
+                    <div class="book-header">
+                        <div class="book-icon">📚</div>
+                        <div class="book-info">
+                            <h2 class="book-title" id="bookTitle"></h2>
+                            <p class="book-author" id="bookAuthor"></p>
+                        </div>
+                    </div>
+
+                    <div class="wisdom-section quote-section">
+                        <div class="section-header">
+                            <span class="section-icon">💬</span>
+                            <h3 data-en="QUOTE" data-es="CITA">QUOTE</h3>
+                        </div>
+                        <blockquote id="wisdomQuote"></blockquote>
+                        <cite id="wisdomSource"></cite>
+                    </div>
+
+                    <div class="wisdom-section why-section">
+                        <div class="section-header">
+                            <span class="section-icon">⚡</span>
+                            <h3 data-en="EXPLANATION" data-es="EXPLICACIÓN">EXPLANATION</h3>
+                        </div>
+                        <p id="wisdomWhy"></p>
+                    </div>
+
+                    <div class="wisdom-section say-section">
+                        <div class="section-header">
+                            <span class="section-icon">🗣️</span>
+                            <h3 data-en="USE IT IN A CONVERSATION" data-es="ÚSALO EN UNA CONVERSACIÓN">USE IT IN A CONVERSATION</h3>
+                        </div>
+                        <p id="wisdomSay"></p>
+                    </div>
+
+                    <div class="wisdom-section summary-section">
+                        <div class="section-header">
+                            <span class="section-icon">📖</span>
+                            <h3 data-en="SUMMARY (1 MIN)" data-es="RESUMEN (1 MIN)">SUMMARY (1 MIN)</h3>
+                        </div>
+                        <p id="wisdomSummary"></p>
+                    </div>
+
+                    <div class="wisdom-section action-section">
+                        <div class="section-header">
+                            <span class="section-icon">🎯</span>
+                            <h3 data-en="ACTION" data-es="ACCIÓN">ACTION</h3>
+                        </div>
+                        <p id="wisdomAction"></p>
+                    </div>
+
+                    <div class="wisdom-controls">
+                        <button class="next-book-btn" id="nextBook" data-en="📚 Next Book" data-es="📚 Siguiente Libro">📚 Next Book</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="wisdom.js"></script>
+</body>
+</html>

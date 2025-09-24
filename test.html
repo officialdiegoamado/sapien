@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sapien Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-button {
+            background: #f59e0b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .test-result {
+            background: #f0f0f0;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Sapien - Quick Test</h1>
+
+    <button class="test-button" onclick="testWisdom()">Test Wisdom Generation</button>
+    <button class="test-button" onclick="testLanguage()">Test Language Switch</button>
+
+    <div id="result" class="test-result">
+        <h3>Test Result:</h3>
+        <p id="resultText">Click a test button above</p>
+    </div>
+
+    <script>
+        let currentLang = 'en';
+
+        const wisdom = {
+            en: {
+                quote: "You do not rise to the level of your goals. You fall to the level of your systems.",
+                author: "James Clear",
+                book: "Atomic Habits"
+            },
+            es: {
+                quote: "No te elevas al nivel de tus metas. Caes al nivel de tus sistemas.",
+                author: "James Clear",
+                book: "Hábitos Atómicos"
+            }
+        };
+
+        function testWisdom() {
+            const w = wisdom[currentLang];
+            document.getElementById('resultText').innerHTML = `
+                <strong>Quote:</strong> "${w.quote}"<br>
+                <strong>Source:</strong> ${w.author}, ${w.book}<br>
+                <strong>Language:</strong> ${currentLang}
+            `;
+            document.getElementById('result').style.display = 'block';
+        }
+
+        function testLanguage() {
+            currentLang = currentLang === 'en' ? 'es' : 'en';
+            document.getElementById('resultText').innerHTML = `
+                Language switched to: <strong>${currentLang}</strong><br>
+                Now click "Test Wisdom Generation" to see it in action!
+            `;
+            document.getElementById('result').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
